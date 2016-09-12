@@ -43,11 +43,11 @@ main =
     , item (toString myRecord)    
     ]
 ```
-- Note that there are no explicit type declarations here, and it is fully functional
+- Note that there are no explicit type declarations, but it totally works!
 - The compiler can almost always infer the types of your expressions and functions
 - _However_ it is generally considered good style/manners to include them for documentation purposes
 - Good to check and see if what the compiler thinks that types are match what _you_ think they are.
-- Sometimes it helps to write the types *first*
+- It often helps to write the types *first* to make sure you know what you're trying to do, and so the compiler can help you get it right.
 
 ```elm
 module Main exposing (..)
