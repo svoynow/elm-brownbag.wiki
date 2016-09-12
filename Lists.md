@@ -1,6 +1,6 @@
 - Lists are typed, can only contain elements of the same type.
 - Think linked list, good for recursion / mapping / folding, not so much for random access
-
+- Syntactic sugar for constructing literals ([])
 ```elm
 > [1,2,3,4]
 [1,2,3,4] : List number
