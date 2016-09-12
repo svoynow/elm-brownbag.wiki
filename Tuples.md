@@ -12,4 +12,4 @@
 > (,,) 1 "foo" "bar"
 (1,"foo","bar") : ( number, String, String )
 ```
-(Don't worry about it, this will make more sense when we learn about defining our own types)
+_Don't worry about it, this will make more sense when we learn about defining our own types_
