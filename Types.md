@@ -42,10 +42,13 @@ Here a and b can be _any_ types, but any actual instance will have those types f
 > Pair 10 "foo"
 Pair 10 "foo" : Pair number String
 ```
-If you wanted to annotate a function with Pair as the type of an argument or return value you'd have to supply real types
-```
-sum : Pair Int Int -> Int
-...
+Functions can be declared to take / return _concrete_ types i.e. ```Pair Int Int`` or
+can be _parametric_. For example:
+```elm
+length : List a -> Int
+-- a is a type variable, length can take a List of anything
+sum : List Int -> Int
+-- sum will only take a list of Ints
 ```
 
 So what's this about "one **or more** data constructors" ??
@@ -56,5 +59,25 @@ So what's this about "one **or more** data constructors" ??
 type Bool = True | False
 ```
 - True and False are the two data constructors for Bool
-
+- We can use these just like Enums in a lot of other languages
+```elm
+type AccountType
+  = Trial
+  | Free
+  | Premium
+```
+- But they are a lot more powerful than that
+```elm
+type User
+  = Anonymous
+  | LoggedIn String
+```
+- Can be recursive
+- Can have type parameters
+```elm
+type Tree a
+ = Leaf a
+ | Branch (Tree a) (Tree a)
+x = Branch (Leaf 10) (Leaf 20)
+```
   
