@@ -78,6 +78,7 @@ type User
 type Tree a
  = Leaf a
  | Branch (Tree a) (Tree a)
-x = Branch (Leaf 10) (Leaf 20)
+> x = Branch (Leaf "bar") (Leaf "foo")
+Branch (Leaf "bar") (Leaf "foo") : Tree String
 ```
   
