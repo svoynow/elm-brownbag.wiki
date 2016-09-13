@@ -43,4 +43,12 @@ update msg model =
 main = 
   App.beginnerProgram { model = model, view = view, update = update}
 ```
-- OK, now let's build something really simple.
+- OK, now let's build something really simple, just a button and a counter.
+- Then two separate buttons for increment and decrement
+- Let's add a form field
+- Then a button to clear it.
+- You should get the idea of the flow of adding functionality to an Elm app
+ - Figure out how you need to model the state, add field(s) to your model accordingly
+ - attach events to your view
+ - handle your new event(s) in your update
+- The order in which you do these is a matter of taste, but you can see how the compiler makes sure you don't forget anything.
