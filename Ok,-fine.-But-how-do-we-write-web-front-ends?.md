@@ -43,3 +43,4 @@ update msg model =
 main = 
   App.beginnerProgram { model = model, view = view, update = update}
 ```
+- OK, now let's build something really simple.
