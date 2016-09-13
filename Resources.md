@@ -5,3 +5,5 @@
 [Elm in Action](https://www.manning.com/books/elm-in-action) - Will be **the** book on Elm. Still a WIP (only 3 chapters so far). 
 
 [Phoenix with Elm](http://www.cultivatehq.com/posts/phoenix-elm-1/) - Long series of blog posts walking through writing an Elm app w/a Phoenix API backend. Nice for seeing how all the pieces fit together
+
+[Elm Hack Night](http://www.meetup.com/Elm-user-group-SF/) - Every three weeks on Wed night at NoRedInk in SoMa
