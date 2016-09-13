@@ -33,7 +33,7 @@ addOneToHead x =
 ```elm
 type Result err val = Ok val | Err err
 ```
-- If a function returns a Result, the compiler makes the caller deal with both the Ok and Err case
+- If a function returns a Result, the compiler makes the caller deal with both the Ok and Err case. Just like we had to deal with the Nothing case in the Maybe example.
 - examples: HTTP requests, calls to Geolocation and Local Storage APIs - anything that might fail.
 
 ##### Basic Data Structures
