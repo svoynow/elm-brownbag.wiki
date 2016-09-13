@@ -13,3 +13,33 @@ type Msg
    | SubmitForm String
    | ReceiveFormResponse FormResponse
 ```
+
+-- In the community this goes by the name of the __The Elm Architecture__ or __TEA__ for short
+-- So, the skeleton of a basic Elm app looks like this:
+```
+module Main exposing (main)
+
+import Html.App as App
+import Html exposing (..)
+
+type alias Model = 
+  {
+
+  }
+
+model : Model
+model = {}
+
+type Msg = NoOp
+
+view : Model -> Html Msg
+view model = div [] []
+
+update : Msg -> Model -> Model
+update msg model = 
+  case msg of
+    NoOp -> model
+
+main = 
+  App.beginnerProgram { model = model, view = view, update = update}
+```
