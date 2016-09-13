@@ -1,14 +1,18 @@
-- Anonymous
+- **Anonymous**
 ```elm
 \x -> x + 1
 ```
-- Named
+as in most languages, these are mostly used to inline callbacks and for simple maps / folds / filters e.g.
+```elm
+List.filter (\x -> x % 7 == 0) [1..100]
+```
+- **Named**
 ```elm
 addOne : Int -> Int
 addOne x = x + 1
 ```
-
-- Even infix operators are _actually_ functions
+any actual program is made up largely of these.
+- Even **infix** operators are _actually_ functions
 ```elm
 > (+) 1 1 
 2 : number
@@ -54,4 +58,4 @@ IOW, it is more correct to say: _repeat takes an Int and returns a function from
 > repeatTenTimes "ha"
 "hahahahahahahahahaha" : String
 ```
-Notice the *implied* parameter in `repeatTenTimes` (eta reduction again!)
+Notice the argument for in `repeatTenTimes` is implicit (eta reduction again!)
