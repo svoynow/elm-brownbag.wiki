@@ -1,0 +1,7 @@
+[The Elm Guide](https://guide.elm-lang.org/) - The _official_ tutorial. A work in progress
+
+[Effects as Data](https://www.youtube.com/watch?v=6EdXaWfoslc) - Talk by Richard Feldman. **Great** on the philosophy of Elm. It is based on a pre 0.17 version of the language, so don't worry too much about the actual code.
+
+[Elm in Action](https://www.manning.com/books/elm-in-action) - Will be **the** book on Elm. Still a WIP (only 3 chapters so far). 
+
+[Phoenix with Elm](http://www.cultivatehq.com/posts/phoenix-elm-1/) - Long series of blog posts walking through writing an Elm app w/a Phoenix API backend. Nice for seeing how all the pieces fit together
