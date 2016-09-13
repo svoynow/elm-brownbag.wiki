@@ -5,4 +5,6 @@ Checkout the repo [README](https://github.com/svoynow/elm-brownbag/blob/hello-wo
 - [Lists](Lists)
 - [Tuples](Tuples)
 - [Records](Records)
+- [Code Interlude : Type Inference](https://github.com/svoynow/elm-brownbag/wiki/Code-Interlude:--Type-Inference)
+- [Functions](Functions)
 
