@@ -10,4 +10,14 @@
 { name = "Bob", address = "123 Main St" } : { address : String, name : String }
 ```
 - `myRecord` and `myRecord2` have _different_ types
-- Generally you give your record types name with the using the _type aliases_
+- Generally you give your record types a name with the using the _type aliases_
+```elm
+> type alias Person =  { firstName : String, streetAddress : String }
+-- you also automatically get a constructor function
+> user = Person "Bob" "123 Main St."
+{ firstName = "Bob", streetAddress = "123 Main St." } : Person
+-- and accessor functions
+> .firstName user
+"Bob" : String
+```
+
