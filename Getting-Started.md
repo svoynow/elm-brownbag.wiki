@@ -9,6 +9,9 @@ Checkout the repo [README](https://github.com/svoynow/elm-brownbag/blob/hello-wo
 - [Functions](Functions)
 - [Types](Types)
 - [Important and useful types from the standard library](https://github.com/svoynow/elm-brownbag/wiki/Important-types-from-the-Standard-Library)
+- [Building Web Apps - The Elm Architecture](https://github.com/svoynow/elm-brownbag/wiki/Ok,-fine.-But-how-do-we-write-web-front-ends%3F)
+- [Tasks, Cmds and HTTP](https://github.com/svoynow/elm-brownbag/wiki/Task-and-Cmd-:-HTTP)
+- [Handling JSON](https://github.com/svoynow/elm-brownbag/wiki/JSON---Encoding-and-Decoding)
 
 
 ----
