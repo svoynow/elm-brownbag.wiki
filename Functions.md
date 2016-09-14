@@ -59,3 +59,17 @@ IOW, it is more correct to say: _repeat takes an Int and returns a function from
 "hahahahahahahahahaha" : String
 ```
 Notice the argument for in `repeatTenTimes` is implicit (eta reduction again!)
+
+##### Let Bindings
+-- the keywords `let` and `in` are how we create local variable bindings
+```elm
+multiplier x =
+  let
+    z = 10
+    multiplyByZ = (*) z
+  in 
+    multiplyByZ x
+```
+- a `let` block is an expression that evaluates to the value of the expression after the `in`
+- variables defined in the `let` block are in scope after they are defined in the `let` section and in the `in`
+- Used mostly for readability and to prevent cluttering the module namespace.
