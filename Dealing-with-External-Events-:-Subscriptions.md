@@ -4,8 +4,9 @@
  - Data from websockets
  - Mouse and Keyboard events
 - *Subscriptions*
- - `Html.App.program` expects a subscriptions function of type `Model -> Sub Msg`
+ - `Html.App.program` expects a subscriptions function of type `Model -> Sub Msg`. Up to now we've been passing it a do nothing function ```\_ -> Sub.none```. 
  - `Sub` like `Cmd` is an opaque type that will at some point produce `Msg`s that will get fed into your input function
+ - By returning a `Sub` from our `subscription` function we are telling the runtime to send us a `Msg` when a certain event happens
  - As with HTTP responses, when you set up a subscription, you need to specify what sort of `Msg` it should send your `update` function
  - The simplest example is from the `Time` package
 ```elm
@@ -43,6 +44,7 @@ view model = body [style [("margin", "100px")]]
           div [] [text <| toString model.lastTick] 
         ]
 
+-- named subscription by convention
 subscriptions : Model -> Sub Msg
 subscriptions model =
       Time.every Time.second Tick
