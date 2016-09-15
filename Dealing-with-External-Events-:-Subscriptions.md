@@ -1,4 +1,4 @@
-****- What about things events that might change the state of your application that *aren't* DOM events?
+- What about things events that might change the state of your application that *aren't* DOM events?
  - Time
  - Geolocation
  - Data from websockets
