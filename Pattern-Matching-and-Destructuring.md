@@ -1,4 +1,4 @@
-##### In Function Definitions
+##### Function Definitions
 - Elm supports very limited pattern matching in function definitions
 - Rule of thumb is that if you can now the exact shape of the input you can pattern match on it in function definition.
  - records, tuples, custom types with only one member (i.e. no | )
@@ -29,5 +29,7 @@ in
   x + y
 ```
 ##### Case Statements
-
+- Pattern matching in case statements is *everywhere*
+- Mainly for covering the various members of union types
+  - Dealing with Maybe / Result
 
