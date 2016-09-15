@@ -1,4 +1,4 @@
-- If you haven't already, follow the instructions in the [here](https://github.com/svoynow/elm-brownbag/blob/hello-world/README.MD)
+- If you haven't already, follow the instructions in the [README](https://github.com/svoynow/elm-brownbag/blob/hello-world/README.MD)
 
 - You can checkout the `records` branch if you'd like
 
