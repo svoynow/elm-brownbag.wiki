@@ -11,7 +11,7 @@
 ```elm
 module Subscriptions exposing (main)
 
-import Time exposing (..)
+import Time exposing (Time)
 import Html.App as App
 import Html exposing (..)
 import Html.Attributes exposing (..)
@@ -45,7 +45,7 @@ view model = body [style [("margin", "100px")]]
 
 subscriptions : Model -> Sub Msg
 subscriptions model =
-      every second Tick
+      Time.every Time.second Tick
   
 main : Program Never
 main = App.program
