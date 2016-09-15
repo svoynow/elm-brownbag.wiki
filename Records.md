@@ -19,6 +19,8 @@
 -- and accessor functions
 > .firstName user
 "Bob" : String
+> user.firstName
+"Bob" : String
 ```
 - There's a special syntax for creating modified versions of existing records
 ```elm
@@ -28,6 +30,6 @@
 { firstName = "Mary", streetAddress = "123 Main St." }
     : { streetAddress : String, firstName : String }
 > bob
-{ firstName = "Bob", streetAddress = "123 Main St." } : Repl.Person
+{ firstName = "Bob", streetAddress = "123 Main St." } : Person
 ``` 
 
