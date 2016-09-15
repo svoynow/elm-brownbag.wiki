@@ -41,5 +41,5 @@ maybeInt maybe default =
     Nothing -> default
 -- FYI there's a built in version of this.
 ``` 
-  - The `update` function of an Elm web app usually structured as a big `case` statement to handle all the possible message types. [e.g](https://raw.githubusercontent.com/svoynow/elm-brownbag/more-counter/Main.elm)
+  - The `update` function of an Elm web app is usually structured as a big `case` statement to handle all the possible message types. [e.g](https://raw.githubusercontent.com/svoynow/elm-brownbag/more-counter/Main.elm)
 
