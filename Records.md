@@ -20,4 +20,14 @@
 > .firstName user
 "Bob" : String
 ```
+- There's a special syntax for creating modified versions of existing records
+```elm
+> type alias Person =  { firstName : String, streetAddress : String }
+> bob = Person "Bob" "123 Main St."
+> mary = { bob | firstName = "Mary" }
+{ firstName = "Mary", streetAddress = "123 Main St." }
+    : { streetAddress : String, firstName : String }
+> bob
+{ firstName = "Bob", streetAddress = "123 Main St." } : Repl.Person
+``` 
 
