@@ -31,5 +31,15 @@ in
 ##### Case Statements
 - Pattern matching in case statements is *everywhere*
 - Mainly for covering the various members of union types
-  - Dealing with Maybe / Result
+  - Dealing with `Maybe` / `Result`
+  - As we'll see soon the `update` function of an Elm web application
+```elm
+maybeWithDefault : Maybe Int -> Int -> Int
+maybeInt maybe default = 
+  case maybe of
+    Just val -> val
+    Nothing -> default
+-- FYI there's a built in version of this.
+``` 
+  - The `update` function of an Elm web app usually structured as a big `case` statement to handle all the possible message types. [e.g](https://raw.githubusercontent.com/svoynow/elm-brownbag/more-counter/Main.elm)
 
