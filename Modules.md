@@ -14,3 +14,17 @@ import Html exposing (text, div)
 import Html as H exposing (text, div)
 -- you can use text and div without qualification, and you can use the alias H to access all other names
 ```
+
+If your app contains multiple modules, their names must match your directory structure.
+```
+├── Main.elm
+├── views
+│   ├── Calendar.elm
+│   ├── Table.elm
+├── types
+│   ├── Msg.elm
+│   ├── Model.elm
+```
+```Calendar.elm``` has to contain ```module Views.Calendar...```, ```Model.elm``` has to contain ```module Types.Msg....```
+
+        
