@@ -45,15 +45,16 @@ main =
   App.beginnerProgram { model = model, view = view, update = update}
 ```
 ---
-- An outline of the Elm Architecture
-  - Your model contains the entire state of your application
+- An outline of The Elm Architecture
+  - Your model is the entire state of your application (the front end, anyway)
   - Your view is a pure function of your model
-  - Your update handles all incoming messages, transforming the model accordingly
-  - Messages can only flow into your update function from **3** sources
-    - HTML events from DOM elements (i.e. clicks, input, blur, focus etc.)
-    - As the result of asynchronous tasks such as [HTTP](https://github.com/svoynow/elm-brownbag/wiki/Task-and-Cmd-:-HTTP) requests
-- As the
----
+  - Your update function is the only way that your model changes (based on incoming messages)
+  - There are only **3** sources for messages that get fed into your update function:
+    - DOM events (click, focus, blur etc.)
+    - The results of asynchronous tasks (i.e. HTTP Requests)
+    - External events (mouse clicks, websocket data, clock ticks etc.)
+
+
 - OK, now let's build something really simple, just a button and a counter.
 - Then two separate buttons for increment and decrement
 - Let's add a form field
