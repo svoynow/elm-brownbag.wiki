@@ -14,4 +14,13 @@
 > 1 :: [2,3,4]
 [1,2,3,4] : List number
 ```
+- As you can see lists are parameterized
+```elm
+> []
+[] : List a
+```
+- `a` is a type variable (more about this later). 
 - And a whole [library](http://package.elm-lang.org/packages/elm-lang/core/latest/List) of the usual functional goodies for lists
+- example: `filter: (a -> Bool) -> List a -> List a`
+
+
