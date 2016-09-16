@@ -33,3 +33,11 @@
 { firstName = "Bob", streetAddress = "123 Main St." } : Person
 ``` 
 
+Elm supports `structural typing` for records
+- this means that a function can be declared:
+```elm
+fullName : {firstName, lastName} -> String
+fullName r = r.firstName ++ " " + r.lastName
+```
+- which means it will accept any record that has _at least_ those two fields
+
