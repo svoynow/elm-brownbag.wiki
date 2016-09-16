@@ -7,3 +7,9 @@
 [Phoenix with Elm](http://www.cultivatehq.com/posts/phoenix-elm-1/) - Long series of blog posts walking through writing an Elm app w/a Phoenix API backend. Nice for seeing how all the pieces fit together
 
 [Elm Hack Night](http://www.meetup.com/Elm-user-group-SF/) - Every three weeks on Wed night at NoRedInk in SoMa
+
+[Elm Dev](https://groups.google.com/forum/#!forum/elm-dev) - Mailing list for language / compiler development. Very low traffic but worth keeping on eye for early announcements of new features / changes
+
+[Elm Discuss](https://groups.google.com/forum/#!forum/elm-discuss) - Mailing list for general developer discussion / help
+
+[Elm Slack](http://elmlang.herokuapp.com/) - Get an invitation here. Generally helpful and friendly
