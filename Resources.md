@@ -1,3 +1,5 @@
+[Try Elm](http://elm-lang.org/try) - Play with Elm in your browser
+
 [The Elm Guide](https://guide.elm-lang.org/) - The _official_ tutorial. A work in progress
 
 [Effects as Data](https://www.youtube.com/watch?v=6EdXaWfoslc) - Talk by Richard Feldman. **Great** on the philosophy of Elm. It is based on a pre 0.17 version of the language, so don't worry too much about the actual code.
