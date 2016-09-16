@@ -61,7 +61,7 @@ IOW, it is more correct to say: _repeat takes an Int and returns a function from
 Notice the argument for in `repeatTenTimes` is implicit (eta reduction again!)
 
 ##### Let Bindings
--- the keywords `let` and `in` are how we create local variable bindings
+-- the keywords `let` and `in` are how we create local name bindings
 ```elm
 multiplier x =
   let
