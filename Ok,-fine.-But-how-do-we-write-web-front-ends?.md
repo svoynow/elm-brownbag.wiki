@@ -4,6 +4,7 @@
    - a `model` - this represents the state of your application. This is usually represented by a record type. You need to provide its initial state.
    - a `view` function that takes an instance of your model type and returns a tree of virtual DOM nodes
    - an `update` function that takes the current model, a message and returns a new model 
+
 - Messages are a union type that you define to represent all the things that can happen in your app.
 ```elm
 -- generally named Msg by convention
@@ -14,9 +15,9 @@ type Msg
    | ReceiveFormResponse FormResponse
 ```
 
--- In the community this goes by the name of the __The Elm Architecture__ or __TEA__ for short
--- So, the skeleton of a basic Elm app looks like this:
-```
+- In the community this goes by the name of the __The Elm Architecture__ or __TEA__ for short
+- So, the skeleton of a basic Elm app looks like this:
+```elm
 module Main exposing (main)
 
 import Html.App as App
@@ -43,6 +44,16 @@ update msg model =
 main = 
   App.beginnerProgram { model = model, view = view, update = update}
 ```
+---
+- An outline of the Elm Architecture
+  - Your model contains the entire state of your application
+  - Your view is a pure function of your model
+  - Your update handles all incoming messages, transforming the model accordingly
+  - Messages can only flow into your update function from **3** sources
+    - HTML events from DOM elements (i.e. clicks, input, blur, focus etc.)
+    - As the result of asynchronous tasks such as [HTTP](https://github.com/svoynow/elm-brownbag/wiki/Task-and-Cmd-:-HTTP) requests
+- As the
+---
 - OK, now let's build something really simple, just a button and a counter.
 - Then two separate buttons for increment and decrement
 - Let's add a form field
