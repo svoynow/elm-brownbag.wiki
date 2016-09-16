@@ -16,6 +16,7 @@ Checkout the repo [README](https://github.com/svoynow/elm-brownbag/blob/hello-wo
 - [Tasks, Cmds and HTTP](https://github.com/svoynow/elm-brownbag/wiki/Task-and-Cmd-:-HTTP)
 - [Handling JSON](https://github.com/svoynow/elm-brownbag/wiki/JSON---Encoding-and-Decoding)
 - [Dealing with External Events - Subscriptions](https://github.com/svoynow/elm-brownbag/wiki/Dealing-with-External-Events-:-Subscriptions)
+- [Integration with Javascript - Ports](https://github.com/svoynow/elm-brownbag/wiki/Ports:-Integrating-with-JS)
 
 
 ----
