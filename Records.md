@@ -31,6 +31,7 @@
     : { streetAddress : String, firstName : String }
 > bob
 { firstName = "Bob", streetAddress = "123 Main St." } : Person
+-- bob remains unchanged, mary is a different record. Everything is immutable
 ``` 
 
 Elm supports `structural typing` for records
