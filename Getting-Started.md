@@ -14,6 +14,7 @@ Checkout the repo [README](https://github.com/svoynow/elm-brownbag/blob/hello-wo
 - [Building Web Apps - The Elm Architecture](https://github.com/svoynow/elm-brownbag/wiki/Ok,-fine.-But-how-do-we-write-web-front-ends%3F)
 - [Tasks, Cmds and HTTP](https://github.com/svoynow/elm-brownbag/wiki/Task-and-Cmd-:-HTTP)
 - [Handling JSON](https://github.com/svoynow/elm-brownbag/wiki/JSON---Encoding-and-Decoding)
+- [Dealing with External Events - Subscriptions](https://github.com/svoynow/elm-brownbag/wiki/Dealing-with-External-Events-:-Subscriptions)
 
 
 ----
