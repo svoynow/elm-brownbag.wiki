@@ -19,7 +19,7 @@ user2 = {name: "Bob", address: "75 19th Ave.", phone: Just "4155431212"}
 - Some functions on Lists return a Maybe because the List itself may be empty.
 ```elm
 -- from the List module
--- head : List a -> Maybe a -- returns Nothing if the list is empty
+-- head : List a -> Maybe a -- returns Nothing if the list is empty or Just a if not
 
 addOneToHead : List Int -> Maybe Int
 addOneToHead x =
