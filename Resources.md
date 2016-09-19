@@ -15,3 +15,5 @@
 [Elm Discuss](https://groups.google.com/forum/#!forum/elm-discuss) - Mailing list for general developer discussion / help
 
 [Elm Slack](http://elmlang.herokuapp.com/) - Get an invitation here. Generally helpful and friendly
+
+![Oooh, A diagram!](https://raw.githubusercontent.com/notyy/learn_elm/master/elm_arch.png)
