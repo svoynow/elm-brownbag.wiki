@@ -16,4 +16,7 @@
 
 [Elm Slack](http://elmlang.herokuapp.com/) - Get an invitation here. Generally helpful and friendly
 
+[ElmConf Videos](http://www.elm-conf.us/speaker/)
+
+Oooh, A diagram!
 ![Oooh, A diagram!](https://raw.githubusercontent.com/notyy/learn_elm/master/elm_arch.png)
